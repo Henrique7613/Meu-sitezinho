@@ -1,0 +1,87 @@
+:root {
+  --bg: #0b3d0b;
+  --surface: #125c12;
+  --text: #e6f7e6;
+  --accent: #79c879;
+  --border: #198519;
+  --shadow: rgba(0, 0, 0, 0.3);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #0a2d0a 0%, #124012 100%);
+  color: var(--text);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header,
+footer,
+.card,
+section {
+  background: rgba(18, 92, 18, 0.85);
+}
+
+header,
+footer {
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+main {
+  padding: 2rem 1.5rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #e9ffe7;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover,
+button:hover {
+  color: #d4ffe0;
+}
+
+button,
+input,
+textarea,
+select {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+}
+
+.card {
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 1rem;
+  box-shadow: 0 16px 40px var(--shadow);
+}
+
+section {
+  margin-bottom: 1.5rem;
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
+
+fieldset {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 1rem;
+  border-radius: 0.75rem;
+}
+
+::selection {
+  background: rgba(121, 200, 121, 0.4);
+  color: #0a2d0a;
+}
